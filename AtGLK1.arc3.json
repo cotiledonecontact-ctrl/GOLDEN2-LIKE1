@@ -1,0 +1,20 @@
+{
+  "name": "GOLDEN2-LIKE1 (AtGLK1)",
+  "unitName": "AtGLK1",
+  "description": "Slowing down the climate, cultivating the future. Representation of the transcription factor GOLDEN2-LIKE 1 (AtGLK1) from Arabidopsis thaliana, which regulates chloroplast development and photosynthetic gene expression. Each token corresponds to one molecule of AtGLK1 (≈1.02×10^14 molecules per leaf).",
+  "image": "https://violet-real-catshark-432.mypinata.cloud/ipfs/bafkreifr6ddllp2irtjdltbm5pvr7w475e266xlcoclpfwyldznsbltnee",
+  "image_integrity": "sha256-YjFmMGM2YjViZjQ4OGNkMjM1Y2MyY2ViZWIxZmRiOWZlOTM1ZWY1ZDYyNzA5NmYyZGIwYjFlNWIyMGFlNmQyMQ==",
+  "image_mimetype": "image/jpeg",
+  "external_url": "https://github.com/cotiledonecontact-ctrl/GOLDEN2-LIKE1",
+  "properties": {
+    "gene": "GOLDEN2-LIKE 1 (AtGLK1)",
+    "species": "Arabidopsis thaliana",
+    "type": "Transcription Factor",
+    "function": "Regulates chloroplast biogenesis and photosynthetic gene expression",
+    "ortholog": "ZmG2 (Zea mays), SlGLK1 (Solanum lycopersicum)",
+    "expression_level": "≈0.17 nmol per leaf (~1.02×10^14 molecules)",
+    "token_equivalence": "1 token = 1 molecule of AtGLK1",
+    "project": "Cotiledone",
+    "network": "Algorand ARC3"
+  }
+}
